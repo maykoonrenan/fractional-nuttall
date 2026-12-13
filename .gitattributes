@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+reference/+original/FractionalNuttall.m -text linguist-vendored
+tests/fixtures/*.csv linguist-generated

@@ -1,0 +1,19 @@
+# MATLAB and GNU Octave
+*.asv
+*.m~
+*.mex*
+*.oct
+*.autosave
+*.mltbx
+octave-workspace
+matlab_crash_dump.*
+slprj/
+codegen/
+
+# Local experiments, editor state and OS metadata
+/results/
+/build/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

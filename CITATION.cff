@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software in research, please cite the paper below."
+type: software
+title: "Fractional Nuttall Windows"
+authors:
+  - family-names: Silva
+    given-names: Maykon Renan Pereira da
+repository-code: "https://github.com/maykoonrenan/fractional-nuttall"
+license: MIT
+abstract: >-
+  MATLAB and GNU Octave implementation of the continuous fractional Fourier
+  transform of the six Nuttall windows studied by Silva, Oliveira and Rocha.
+keywords:
+  - fractional Fourier transform
+  - Nuttall windows
+  - spectral analysis
+  - MATLAB
+  - GNU Octave
+preferred-citation:
+  type: article
+  title: "Enhancing Time–Frequency Signal Analysis: Integrating Windowing with the Fractional Fourier Transform for Modern Applications"
+  authors:
+    - family-names: Silva
+      given-names: Maykon
+    - family-names: Oliveira
+      given-names: Ricardo
+    - family-names: Rocha
+      given-names: Flávio
+  journal: "Circuits, Systems, and Signal Processing"
+  year: 2025
+  volume: 44
+  start: 4988
+  end: 5009
+  doi: "10.1007/s00034-025-03035-7"
+  url: "https://doi.org/10.1007/s00034-025-03035-7"
